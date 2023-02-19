@@ -1,6 +1,8 @@
 # Table of Contents
+ 
+[How to Discard Food Waste](#How-to-Discard-Food-Waste)
+[Ho to Use up Leftovers](#How-to-use-up-Leftovers)
 
-[How to Discard Food Waste](#table-of-contents)
 ## H2
 
 ### H3
