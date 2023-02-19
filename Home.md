@@ -1,5 +1,6 @@
-# H1
+# Table of Contents
 
+[How to Discard Food Waste]
 ## H2
 
 ### H3
