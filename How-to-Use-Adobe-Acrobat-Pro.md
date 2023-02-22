@@ -1,4 +1,4 @@
-# Table of Contents
+# Table of Contents 
  
 1. [How to Create a PDF file](#How-to-Create-PDFs)
 1. [How to Create Print-Ready PDFs](#How-to-Create-Print-Ready-PDFs)
