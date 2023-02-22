@@ -1,5 +1,6 @@
 # Table of Contents 
 
+1. [What is Adobe Acrobat Pro XI?](What-is-Adobe-Acrobat-Pro-XI?)
 1. [Create Print-Ready PDFs](#Create-Print-Ready-PDFs)
 1. [Convert a Scanned Document into a Searchable PDF File](#Convert-a-Scanned-Document-into-a-Searchable-PDF-File)
 1. [Create PDF Portfolios](#Create-PDF-Portfolios)
@@ -7,10 +8,9 @@
 ## H2
 
 ### H3
- 
+## What is Adobe Acrobat Pro XI?
+Adobe Acrobat Pro XI is a collection of software applications, initially released on October 15, 2012 by Adobe Systems for viewing, editing and creating PDF files. 
 
-### What is Adobe Acrobat Pro XI?
- Adobe Acrobat XI Pro allows you to create, view and modify files in Portable Document Format (PDF).
 ### Detailed Overview
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
 ### Example
