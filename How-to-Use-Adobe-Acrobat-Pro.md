@@ -1,8 +1,8 @@
 # Table of Contents
  
-1. 1. [How to Create a PDF file](#How-to-Create-PDFs)
-2. 1. [How to Create Print-Ready PDFs](#How-to-Create-Print-Ready-PDFs)
-3. 1. [How to Convert Scanned Documents into Searchable, Editable PDFs](#How to Convert Scanned Documents into Searchable, Editable PDFs)
+1. [How to Create a PDF file](#How-to-Create-PDFs)
+1. [How to Create Print-Ready PDFs](#How-to-Create-Print-Ready-PDFs)
+1. [How to Convert Scanned Documents into Searchable PDFs](#How-to-Convert-Scanned-Documents-into-Searchable-PDFs)
 
 ## H2
 
