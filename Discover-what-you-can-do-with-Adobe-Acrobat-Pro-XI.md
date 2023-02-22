@@ -1,8 +1,9 @@
 # Table of Contents 
  
-1. [Create a PDF file](#Create-a-PDF-file)
+1. [Create PDF Files](#Create-PDF-Files)
 1. [Create Print-Ready PDFs](#Create-Print-Ready-PDFs)
 1. [Convert a Scanned Document into a Searchable PDF File](#Convert-a-Scanned-Document-into-a-Searchable-PDF-File)
+1. [Create PDF Portfolios](#Create-PDF-Portfolios)
 
 ## H2
 
