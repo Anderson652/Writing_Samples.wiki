@@ -1,6 +1,6 @@
 # Table of Contents 
 1. [What is Adobe Acrobat Pro XI?](#What-is-Adobe-Acrobat-Pro-XI)
-1. [Create Print Ready PDFs](#Create-Print-Ready-PDFs)
+1. [How to Create Print Ready PDFs](#How-to-Create-Print-Ready-PDFs)
 1. [Convert a Scanned Document into a Searchable PDF File](#Convert-a-Scanned-Document-into-a-Searchable-PDF-File)
 1. [Create PDF Portfolios](#Create-PDF-Portfolios)
 
@@ -16,22 +16,13 @@ Adobe Acrobat Pro XI is a collection of software applications that can be used f
 
 <div align="left">
       <a href="https://user-images.githubusercontent.com/120705284/220956819-55fd35f6-b1be-4253-a1aa-a0c25c4bbe68.mp4">
-         <img src="https://user-images.githubusercontent.com/120705284/220944129-f78faeb9-8d6d-48b1-a38f-4a82b7949950.jpg" style="width:100%;">
+         <img src="https://user-images.githubusercontent.com/120705284/220959790-4b170917-c13c-44f7-8784-80c49e9d213c.jpg" style="width:100%;">
       </a>
 </div>
  
 
-https://user-images.githubusercontent.com/120705284/220956819-55fd35f6-b1be-4253-a1aa-a0c25c4bbe68.mp4
-
 
  
-![Cover-Image](https://user-images.githubusercontent.com/120705284/220944129-f78faeb9-8d6d-48b1-a38f-4a82b7949950.jpg)
-
-
-https://user-images.githubusercontent.com/120705284/220942685-88499e78-b8d7-498c-9bb2-db524baa6896.mp4
-
-
-
 ![Print-ready 0](https://user-images.githubusercontent.com/120705284/220832934-e180a80d-ef7f-41e3-a3cc-53343fd8b224.jpg)
 
 ![Print-ready 1](https://user-images.githubusercontent.com/120705284/220832951-31420120-2d0f-43ac-92b5-9acb56abd834.jpg)
