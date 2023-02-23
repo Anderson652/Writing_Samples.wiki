@@ -16,7 +16,7 @@ Adobe Acrobat Pro XI is a collection of software applications that can be used f
 
 <div align="left">
       <a href="https://user-images.githubusercontent.com/120705284/220942685-88499e78-b8d7-498c-9bb2-db524baa6896.mp4">
-         <img src= ![Print-ready 0](https://user-images.githubusercontent.com/120705284/220832934-e180a80d-ef7f-41e3-a3cc-53343fd8b224.jpg)>
+         <img src="https://user-images.githubusercontent.com/120705284/220944129-f78faeb9-8d6d-48b1-a38f-4a82b7949950.jpg" style="width:100%;">
       </a>
 </div>
  
