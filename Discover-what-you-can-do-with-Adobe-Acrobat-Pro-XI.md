@@ -14,10 +14,29 @@ Adobe Acrobat Pro XI is a collection of software applications that can be used f
 1. Open the document in Adobe Acrobat Pro
 1. Choose **Tools** > **Print Production** > **Preflight** > **Convert to PDF/X-1a SWOP** > **Analyze and Fix** > **Save**
 
+<div align="left">
+      <a href="https://user-images.githubusercontent.com/120705284/220834807-b05e1781-2094-4623-99cc-e9016bc7794a.mp4">
+         <img src="https://img.https://user-images.githubusercontent.com/120705284/220834807-b05e1781-2094-4623-99cc-e9016bc7794a.mp4" style="width:100%;">
+      </a>
+</div>
 
+https://user-images.githubusercontent.com/120705284/220834807-b05e1781-2094-4623-99cc-e9016bc7794a.mp4
+
+
+![Print-ready 0](https://user-images.githubusercontent.com/120705284/220832934-e180a80d-ef7f-41e3-a3cc-53343fd8b224.jpg)
+
+![Print-ready 1](https://user-images.githubusercontent.com/120705284/220832951-31420120-2d0f-43ac-92b5-9acb56abd834.jpg)
+
+![Print-ready 2](https://user-images.githubusercontent.com/120705284/220832963-45694156-e0bf-4e20-a6d1-bef0e5025398.jpg)
+
+![Print-ready 3](https://user-images.githubusercontent.com/120705284/220832970-6e4bcb71-e494-42b5-8362-14cbce78d73c.jpg)
+
+![Print-ready 4](https://user-images.githubusercontent.com/120705284/220832979-25f7f43b-f992-419c-b00c-50511916be79.jpg)
 
 
 ### Detailed Overview
+ 
+
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
