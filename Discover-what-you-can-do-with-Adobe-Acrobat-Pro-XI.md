@@ -1,12 +1,14 @@
+# What is Adobe Acrobat Pro XI?
+Adobe Acrobat Pro XI is a collection of software applications that can be used for viewing, editing and creating PDF files. Although commonly used to 
+
 # Table of Contents 
-1. [What is Adobe Acrobat Pro XI?](##What-is-Adobe-Acrobat-Pro-XI?)
 1. [Create Print Ready PDFs](#Create-Print-Ready-PDFs)
 1. [Convert a Scanned Document into a Searchable PDF File](#Convert-a-Scanned-Document-into-a-Searchable-PDF-File)
 1. [Create PDF Portfolios](#Create-PDF-Portfolios)
+ 
 
+##Concept: How to Create Print Ready PDFs
 
-## What is Adobe Acrobat Pro XI?
-Adobe Acrobat Pro XI is a collection of software applications that can be used for viewing, editing and creating PDF files. 
 
 ### Detailed Overview
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
