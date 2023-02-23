@@ -15,15 +15,17 @@ Adobe Acrobat Pro XI is a collection of software applications that can be used f
 1. Choose **Tools** > **Print Production** > **Preflight** > **Convert to PDF/X-1a SWOP** > **Analyze and Fix** > **Save**
 
 <div align="left">
-      <a href="https://user-images.githubusercontent.com/120705284/220834807-b05e1781-2094-4623-99cc-e9016bc7794a.mp4">
-         <img src="https://user-images.githubusercontent.com/120705284/220832934-e180a80d-ef7f-41e3-a3cc-53343fd8b224.jpg)" style="width:100%;">
+      <a href="https://user-images.githubusercontent.com/120705284/220942685-88499e78-b8d7-498c-9bb2-db524baa6896.mp4">
+         <img src= ![Print-ready 0](https://user-images.githubusercontent.com/120705284/220832934-e180a80d-ef7f-41e3-a3cc-53343fd8b224.jpg)>
       </a>
 </div>
  
+ 
+![Cover-Image](https://user-images.githubusercontent.com/120705284/220944129-f78faeb9-8d6d-48b1-a38f-4a82b7949950.jpg)
 
 
- <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
-![Print](https://user-images.githubusercontent.com/120705284/220846935-ea7b4d2c-d06d-4309-98e6-d805d8e7a28b.jpg)
+https://user-images.githubusercontent.com/120705284/220942685-88499e78-b8d7-498c-9bb2-db524baa6896.mp4
+
 
 
 ![Print-ready 0](https://user-images.githubusercontent.com/120705284/220832934-e180a80d-ef7f-41e3-a3cc-53343fd8b224.jpg)
