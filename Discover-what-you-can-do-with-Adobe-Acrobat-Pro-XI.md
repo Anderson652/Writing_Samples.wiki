@@ -12,7 +12,7 @@ Adobe Acrobat Pro XI is a collection of software applications that can be used f
 
 ## Concept: How to Create Print Ready PDFs
 1. Open the document in Adobe Acrobat Pro
-1. Choose **Tools ** > **Print Production** > **Preflight** > **Convert to PDF/X-1a SWOP**
+1. Choose **Tools** > **Print Production** > **Preflight** > **Convert to PDF/X-1a SWOP**
 
 
 ### Detailed Overview
