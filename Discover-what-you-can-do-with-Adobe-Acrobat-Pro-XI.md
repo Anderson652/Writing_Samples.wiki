@@ -20,7 +20,8 @@ Adobe Acrobat Pro XI is a collection of software applications that can be used f
       </a>
 </div>
  
-
+#### Reference
+ 
 
  
 ![Print-ready 0](https://user-images.githubusercontent.com/120705284/220832934-e180a80d-ef7f-41e3-a3cc-53343fd8b224.jpg)
@@ -35,7 +36,8 @@ Adobe Acrobat Pro XI is a collection of software applications that can be used f
 
 
 ### Detailed Overview
- 
+|---Type---|---Information---|
+
 
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
 ### Example
