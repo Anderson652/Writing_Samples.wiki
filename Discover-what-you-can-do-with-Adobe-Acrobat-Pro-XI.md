@@ -11,6 +11,8 @@ Adobe Acrobat Pro XI is a collection of software applications that can be used f
 ![Adobe Acrobat2](https://user-images.githubusercontent.com/120705284/220823490-c121986a-6891-4926-9249-3e48f5f35b4c.jpg)
 
 ### How to Create Print Ready PDFs
+Standard PDFs are not print-ready. They may have poor quality images and colors, which may not print correctly or print at a very low quality. You can use Acrobat Pro to create high-resolution print-ready PDFs from your standard PDFs. 
+
 1. Open the document in Adobe Acrobat Pro
 1. Choose **Tools** > **Print Production** > **Preflight** > **Convert to PDF/X-1a SWOP** > **Analyze and Fix** > **Save**
 
