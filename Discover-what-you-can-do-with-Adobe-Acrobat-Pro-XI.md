@@ -10,7 +10,7 @@ Adobe Acrobat Pro XI is a collection of software applications that can be used f
 ###### Figure 1: Adobe Acrobat Pro XI
 ![Adobe Acrobat2](https://user-images.githubusercontent.com/120705284/220823490-c121986a-6891-4926-9249-3e48f5f35b4c.jpg)
 
-## How to Create Print Ready PDFs
+### How to Create Print Ready PDFs
 1. Open the document in Adobe Acrobat Pro
 1. Choose **Tools** > **Print Production** > **Preflight** > **Convert to PDF/X-1a SWOP** > **Analyze and Fix** > **Save**
 
@@ -23,22 +23,12 @@ Adobe Acrobat Pro XI is a collection of software applications that can be used f
 ### Reference
 | Type | Information |
 | :--- | :--- |
-|PDF/X-1a| For black & white, CMYK or spot color jobs|
-|PDF/X-3 | <ul> <li> Prints black&white, CMYK or spot color jobs </li> <li> Files may contain RGB/LAB/ -  necessary when the the color management system needs to convert these to CMYK. </li> </ul>|
-|PDF/X-4 | <ul> <li> The use of transparency is allowed. </li> <li>All color data can be grayscale, CMYK, named spot colors, RGB, Lab or ICC-profile based. </li> <li>Image data can be 8-bit or 16-bit. 16-bit images are still rarely used and may cause issues with quite a few RIPs and workflows.</li> </ul>|
+|PDF/X-1a|<ul> For black & white, CMYK or spot color jobs </ul>|
+|PDF/X-3 | <ul> <li> Prints black & white, CMYK or spot color jobs </li> <li> Files may contain RGB/LAB/ -  necessary when the the color management system needs to convert these to CMYK </li> </ul>|
+|PDF/X-4 | <ul> <li> The use of transparency is allowed </li> <li>All color data can be grayscale, CMYK, named spot colors, RGB, Lab or ICC-profile based </li> <li>Image data can be 8-bit or 16-bit. 16-bit images are still rarely used and may cause issues with quite a few RIPs and workflows </li> </ul>|
 
 
  
-![Print-ready 0](https://user-images.githubusercontent.com/120705284/220832934-e180a80d-ef7f-41e3-a3cc-53343fd8b224.jpg)
-
-![Print-ready 1](https://user-images.githubusercontent.com/120705284/220832951-31420120-2d0f-43ac-92b5-9acb56abd834.jpg)
-
-![Print-ready 2](https://user-images.githubusercontent.com/120705284/220832963-45694156-e0bf-4e20-a6d1-bef0e5025398.jpg)
-
-![Print-ready 3](https://user-images.githubusercontent.com/120705284/220832970-6e4bcb71-e494-42b5-8362-14cbce78d73c.jpg)
-
-![Print-ready 4](https://user-images.githubusercontent.com/120705284/220832979-25f7f43b-f992-419c-b00c-50511916be79.jpg)
-
 
 ### Detailed Overview
 |---Type---|---Information---|
