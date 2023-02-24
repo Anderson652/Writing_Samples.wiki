@@ -20,12 +20,12 @@ Adobe Acrobat Pro XI is a collection of software applications that can be used f
       </a>
 </div>
  
-#### Reference
+### Reference
 | Type | Information |
 | :--- | :--- |
 |PDF/X-1a| For black & white, CMYK or spot color jobs|
-|PDF/X-3 | Prints black&white, CMYK or spot color jobs <p> Files may contain RGB/LAB/ -  necessary when the the color management system needs to convert these to CMYK.|
-|PDF/X-4 | The use of transparency is allowed. <p> All color data can be grayscale, CMYK, named spot colors, RGB, Lab or ICC-profile based. <p> Image data can be 8-bit or 16-bit. 16-bit images are still rarely used and may cause issues with quite a few RIPs and workflows.|
+|PDF/X-3 | <ul> <li> Prints black&white, CMYK or spot color jobs </li> <li> Files may contain RGB/LAB/ -  necessary when the the color management system needs to convert these to CMYK. </li> </ul>|
+|PDF/X-4 | <ul> <li> The use of transparency is allowed. </li> <li>All color data can be grayscale, CMYK, named spot colors, RGB, Lab or ICC-profile based. </li> <li>Image data can be 8-bit or 16-bit. 16-bit images are still rarely used and may cause issues with quite a few RIPs and workflows.</li> </ul>|
 
 
  
