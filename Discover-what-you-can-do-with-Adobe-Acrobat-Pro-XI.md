@@ -5,10 +5,16 @@
 1. [Create PDF Portfolios](#Create-PDF-Portfolios)
 
 ## What is Adobe Acrobat Pro XI?
-Adobe Acrobat Pro XI is a collection of software applications that can be used for viewing, editing and creating PDF files. Although commonly used to 
+Adobe Acrobat Pro XI is a collection of software applications that can be used for viewing, editing and creating Portable Document Files (PDFs).   
 
 ###### Figure 1: Adobe Acrobat Pro XI
 ![Adobe Acrobat2](https://user-images.githubusercontent.com/120705284/220823490-c121986a-6891-4926-9249-3e48f5f35b4c.jpg)
+
+There are two types of PDF files:
+**Text-Based PDFs**: <p> These are created when documents are deliberately saved as PDFs in Microsoft Word or similar applications. </p>
+**Image-Base PDFs:** <p> These are actually scanned images that have been converted to PDFs. With this type of file, you lose the ability to search, edit, copy, and paste text. 
+
+
 
 ### How to Create Print Ready PDFs
 Standard PDFs are not print-ready. They may have poor quality images and colors, which may not print correctly or print at a very low quality. You can use Acrobat Pro to create high-resolution print-ready PDFs from your standard PDFs. 
