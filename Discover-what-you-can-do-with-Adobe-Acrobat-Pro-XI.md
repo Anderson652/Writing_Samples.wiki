@@ -10,12 +10,15 @@ Adobe Acrobat Pro XI is a collection of software applications that can be used f
 ###### Figure 1: Adobe Acrobat Pro XI
 ![Adobe Acrobat2](https://user-images.githubusercontent.com/120705284/220823490-c121986a-6891-4926-9249-3e48f5f35b4c.jpg)
 
+## How to Convert a Scanned Document into a Searchable PDF File
 There are two types of PDFs: 
-| Type | Information |
-| :--- | :--- |
-|Text-Based PDFs**| These are created when documents are deliberately saved as PDFs in Microsoft Word or similar applications.|
-|Image-Base PDFs**| Scanned files that are now images and have been converted to PDFs. With this type of file, you lose the ability to search, edit, copy, and paste text.|
+| **Type**| **Meaning**|
+| :---| :---|
+|Text-Based PDFs| These are created when documents are deliberately saved as PDFs in Microsoft Word or similar applications.|
+|Image-Base PDFs| Scanned files that are now images and have been converted to PDFs. With this type of file, you lose the ability to search, edit, copy, and paste text.|
 
+Open the document in Adobe Acrobat Pro
+Choose >Tools >
 
 
 ### How to Create Print Ready PDFs
