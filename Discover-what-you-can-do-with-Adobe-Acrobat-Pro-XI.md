@@ -15,7 +15,7 @@ There are two types of PDFs:
 | **Type**| **Meaning**|
 | :---| :---|
 |Text-Based PDFs| These are created when documents are deliberately saved as PDFs in Microsoft Word or similar applications.|
-|Image-Base PDFs| Scanned files that are now images and have been converted to PDFs. With this type of file, you lose the ability to search, edit, copy, and paste text.|
+|Image-Base PDFs| These are scanned files that are now images and have been converted to PDFs. With this type of file, you lose the ability to search, edit, copy, and paste text.|
 
 Open the document in Adobe Acrobat Pro
 Choose >Tools >
