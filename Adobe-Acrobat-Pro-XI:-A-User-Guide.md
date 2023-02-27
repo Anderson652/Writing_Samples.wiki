@@ -1,7 +1,7 @@
 # Table of Contents 
 1. [What is Adobe Acrobat Pro XI?](#What-is-Adobe-Acrobat-Pro-XI)
-1. [How to Create Print Ready PDFs](#How-to-Create-Print-Ready-PDFs)
-1. [Convert a Scanned Document into a Searchable PDF File](#Convert-a-Scanned-Document-into-a-Searchable-PDF-File)
+1. [How to Convert a Scanned Document into a Searchable PDF](#How-to-Convert-a-Scanned-Document-into-a-Searchable-PDF)
+1. [How to Create Print Ready PDFs](#How-to-Create-Print-Ready-PDFs) 
 1. [Create PDF Portfolios](#Create-PDF-Portfolios)
 
 ## What is Adobe Acrobat Pro XI?
@@ -10,15 +10,30 @@ Adobe Acrobat Pro XI is a collection of software applications that can be used f
 ###### Figure 1: Adobe Acrobat Pro XI
 ![Adobe Acrobat2](https://user-images.githubusercontent.com/120705284/220823490-c121986a-6891-4926-9249-3e48f5f35b4c.jpg)
 
-## How to Convert a Scanned Document into a Searchable PDF File
+## How to Convert a Scanned Document into a Searchable PDF
 There are two types of PDFs: 
-| **Type**| **Meaning**|
+| **Type**| **Information**|
 | :---| :---|
 |Text-Based PDFs| These are created when documents are deliberately saved as PDFs in Microsoft Word or similar applications.|
 |Image-Base PDFs| These are scanned files that are now images and have been converted to PDFs. With this type of file, you lose the ability to search, edit, copy, and paste text.|
 
-Open the document in Adobe Acrobat Pro
-Choose >Tools >
+1. Open the document in Adobe Acrobat Pro
+1. Choose > **Tools** > **Text Recognition** > **In this File** > (**All Pages**, **Current Page**, or **From Page**) > **Ok**
+   
+![Searchable1](https://user-images.githubusercontent.com/120705284/221704015-935de7b7-4328-40a5-b801-37210a3d9921.jpg)
+##### 
+
+![Searchable2](https://user-images.githubusercontent.com/120705284/221704785-a1bcf3f0-1350-40d3-82cb-7dceb4c9fed6.jpg)
+#### 
+![Searchable3](https://user-images.githubusercontent.com/120705284/221706963-a04270eb-e904-4275-86eb-610948c45bda.jpg)
+
+###
+![Searchable4](https://user-images.githubusercontent.com/120705284/221708516-ebdbafb3-6af1-4eab-840b-ab729523a8c1.jpg)
+
+#####
+![Searchable5](https://user-images.githubusercontent.com/120705284/221708681-0888802b-799c-48e7-a69e-aab1d12e96e1.jpg)
+
+ 
 
 
 ### How to Create Print Ready PDFs
