@@ -40,18 +40,6 @@ _In this section provide the details related to your conceptual information. Thi
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
 
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
-      </a>
-</div>
-
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=RPtImg9oYyc">
-         <img src="https://img.youtube.com/vi/RPtImg9oYyc/0.jpg" style="width:100%;">
-      </a>
-</div>
-
 
 
 Welcome to the Writing_Samples wiki!
