@@ -2,7 +2,7 @@
 1. [What is Adobe Acrobat Pro XI?](#What-is-Adobe-Acrobat-Pro-XI)
 1. [How to Convert a Scanned Document into a Searchable PDF](#How-to-Convert-a-Scanned-Document-into-a-Searchable-PDF)
 1. [How to Create Print Ready PDFs](#How-to-Create-Print-Ready-PDFs) 
-1. [Create PDF Portfolios](#Create-PDF-Portfolios)
+1. [How to Create PDF Portfolios](#How-to-Create-PDF-Portfolios)
 
 ## What is Adobe Acrobat Pro XI?
 Adobe Acrobat Pro XI is a collection of software applications that can be used for viewing, editing and creating Portable Document Files (PDFs).   
@@ -12,29 +12,28 @@ Adobe Acrobat Pro XI is a collection of software applications that can be used f
 
 ## How to Convert a Scanned Document into a Searchable PDF
 There are two types of PDFs: 
-| **Type**| **Information**|
+| **Type**| **Description**|
 | :---| :---|
 |Text-Based PDFs| These are created when documents are deliberately saved as PDFs in Microsoft Word or similar applications.|
 |Image-Base PDFs| These are scanned files that are now images and have been converted to PDFs. With this type of file, you lose the ability to search, edit, copy, and paste text.|
 
 1. Open the document in Adobe Acrobat Pro
 1. Choose > **Tools** > **Text Recognition** > **In this File** > (**All Pages**, **Current Page**, or **From Page**) > **Ok**
-   
+  
+#### Figure 2
 ![Searchable1](https://user-images.githubusercontent.com/120705284/221704015-935de7b7-4328-40a5-b801-37210a3d9921.jpg)
-##### 
-
+ 
+#### Figure 3
 ![Searchable2](https://user-images.githubusercontent.com/120705284/221704785-a1bcf3f0-1350-40d3-82cb-7dceb4c9fed6.jpg)
-#### 
+
+#### Figure 4
 ![Searchable3](https://user-images.githubusercontent.com/120705284/221706963-a04270eb-e904-4275-86eb-610948c45bda.jpg)
 
-###
+#### Figure 5
 ![Searchable4](https://user-images.githubusercontent.com/120705284/221708516-ebdbafb3-6af1-4eab-840b-ab729523a8c1.jpg)
 
-#####
+ ##### Figure 6
 ![Searchable5](https://user-images.githubusercontent.com/120705284/221708681-0888802b-799c-48e7-a69e-aab1d12e96e1.jpg)
-
- 
-
 
 ### How to Create Print Ready PDFs
 Standard PDFs are not print-ready. They may have poor quality images and colors, which may not print correctly or print at a very low quality. You can use Acrobat Pro to create high-resolution print-ready PDFs from your standard PDFs. 
@@ -56,7 +55,8 @@ Standard PDFs are not print-ready. They may have poor quality images and colors,
 |PDF/X-4 | <ul> <li> The use of transparency is allowed </li> <li>All color data can be grayscale, CMYK, named spot colors, RGB, Lab or ICC-profile based </li> <li>Image data can be 8-bit or 16-bit. 16-bit images are still rarely used and may cause issues with quite a few RIPs and workflows </li> </ul>|
 
 
- 
+## How to Create PDF Portfolios
+
 
 ### Detailed Overview
 |---Type---|---Information---|
